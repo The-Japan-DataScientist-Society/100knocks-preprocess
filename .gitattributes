@@ -1,1 +1,7 @@
 *.sh		text eol=lf
+
+# rulesyncで.rulesync/rules/から生成するファイル。
+# PRの差分で折りたたまれるよう、生成ファイルとして扱う。
+/AGENTS.md linguist-generated=true
+/CLAUDE.md linguist-generated=true
+/.github/copilot-instructions.md linguist-generated=true
