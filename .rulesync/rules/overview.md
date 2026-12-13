@@ -76,6 +76,14 @@ uvx --with pylint nbqa pylint docker/work/preprocess_knock_Python.ipynb docker/w
 
 Dockerfile 内の setuid/setgid ビットの除去や不要キャッシュの削除は、dockle の指摘に対応するためのもの。削除しないこと。
 
+## Issue と Pull Request
+
+- Issue や PR を作成する前に、同様の Issue や PR がすでにないかを確認する。
+  - Issue と PR の両方を、クローズ済みのものも含めて検索する。
+  - Issue は `gh issue list --state all --search "<キーワード>"` で検索する。
+  - PR は `gh pr list --state all --search "<キーワード>"` で検索する。
+  - 同様のものが見つかった場合は、新しく作成せず、その Issue や PR を報告して対応を相談する。
+
 ## 過去のレビューで指摘された点
 
 同じ指摘を繰り返さないよう、過去の PR のレビューで指摘された点をまとめる。
