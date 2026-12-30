@@ -1,0 +1,3 @@
+# rulesyncの出力はPrettierの整形と異なり、整形しても再生成で元に戻るため、検査の対象から外す
+.claude/rules/
+.github/instructions/

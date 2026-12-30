@@ -6,7 +6,9 @@
     "**/node_modules/**",
     "**/CLAUDE.md",
     "**/AGENTS.md",
-    "**/.github/copilot-instructions.md"
+    "**/.claude/rules/**",
+    "**/.github/copilot-instructions.md",
+    "**/.github/instructions/**"
   ],
   "absolute": true
 }
