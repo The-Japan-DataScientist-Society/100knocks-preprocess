@@ -9,4 +9,4 @@ dependencies = ["jupysql==0.7.2", "prettytable==3.10.0", "psycopg2==2.9.10", "im
 
 [tool.uv]
 package = false
-required-version = "==0.13.6"
+required-version = "==0.14.0"
