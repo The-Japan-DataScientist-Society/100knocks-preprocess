@@ -4,4 +4,6 @@
 # PRの差分で折りたたまれるよう、生成ファイルとして扱う。
 /AGENTS.md linguist-generated=true
 /CLAUDE.md linguist-generated=true
+/.claude/rules/** linguist-generated=true
 /.github/copilot-instructions.md linguist-generated=true
+/.github/instructions/** linguist-generated=true
